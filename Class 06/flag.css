@@ -1,0 +1,57 @@
+
+.flag{
+    height: 300px;
+    width: 400px;
+    background-color: green;
+    position: relative;
+    top: 50px;
+    left: 50px;
+
+}
+.circle{
+    height: 150px;
+    width: 150px;
+    background-color: red;
+    position: absolute;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%); 
+}
+.one{
+    height: 75px;
+    width: 75px;
+    background-color:blue;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+.two{
+    height: 75px;
+    width: 75px;
+    background-color:blue;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+.three {
+    height: 75px;
+    width: 75px;
+    background-color:blue;
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+
+}
+.four {
+    height: 75px;
+    width: 75px;
+    background-color:blue;
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+}
+
+
+
+

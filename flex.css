@@ -1,0 +1,16 @@
+
+.mother-container{
+    background-color:rgb(57, 116, 131);
+    display: flex;
+    justify-content: space-evenly;
+    border-radius: 15px;
+    border: 2px solid black
+}
+
+.mother-container div{
+    background-color: rgb(97, 169, 182);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+
+}

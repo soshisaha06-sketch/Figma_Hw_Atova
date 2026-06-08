@@ -1,0 +1,36 @@
+.container{
+    text-align: center;
+}
+
+
+
+.email{
+    height: 25px;
+    width: 300px;
+}
+.password{
+     height: 25px;
+    width: 300px;
+    margin-top: 10px;  
+}
+
+.background{
+    height: 350px;
+    width: 200px;
+    text-align: center;
+    background-color: rgb(42, 155, 189);
+    padding-top: 10px;
+    border-radius: 15px;
+    
+}
+
+.image{
+    height: 150px;
+    width: 180px;
+    border-radius: 15px;
+}
+
+.logo{
+    height: 30px;
+    width: 30px;
+}
